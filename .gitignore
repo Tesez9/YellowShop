@@ -1,0 +1,13 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+
+.vscode/
+
+node_modules/
+dist/
+build/
+
+*.log
+.docker/
